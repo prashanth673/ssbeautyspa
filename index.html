@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SS Beauty Spa Gachibowli | Spa &amp; Massage in Hyderabad</title>
+  <meta name="description" content="Visit SS Beauty Spa in Gachibowli, Hyderabad for a relaxing spa experience. Explore massage and aromatherapy treatments, and contact us to book.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#fbf7f4">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="SS Beauty Spa">
+  <meta property="og:title" content="SS Beauty Spa Gachibowli | Spa &amp; Massage in Hyderabad">
+  <meta property="og:description" content="Visit SS Beauty Spa in Gachibowli, Hyderabad for a relaxing spa experience. Explore massage and aromatherapy treatments, and contact us to book.">
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Local Business Schema for Local Search Ranking -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "SS Beauty Spa",
+    "image": "logo.png",
+    "@id": "https://www.google.com/maps/place/SS+Beauty+Spa/@17.4454312,78.3626624,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb99fff167d665:0xb33b37b7c0f0df44!8m2!3d17.4454312!4d78.3626624!16s%2Fg%2F11wqr5kglj",
+    "telephone": "+918919584117",
+    "description": "SS Beauty Spa offers beauty and wellness services in Gachibowli, Hyderabad. Contact us to enquire about treatments and appointments.",
+    "hasMap": "https://www.google.com/maps/place/SS+Beauty+Spa/@17.4454312,78.3626624,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb99fff167d665:0xb33b37b7c0f0df44!8m2!3d17.4454312!4d78.3626624!16s%2Fg%2F11wqr5kglj",
+    "areaServed": "Gachibowli, Hyderabad",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Flat no 302, Sri Krishna Paradise, Street No. 3, Chhota Anjaiah Nagar",
+      "addressLocality": "Gachibowli, Hyderabad",
+      "addressRegion": "Telangana",
+      "postalCode": "500032",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 17.4454312,
+      "longitude": 78.3626624
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --gold-light: #f7e08b;
+      --gold: #d4af37;
+      --gold-dark: #9c7a1c;
+      --bg-dark: #060e0a;
+      --bg-card: rgba(14, 26, 19, 0.88);
+      --bg-surface: #0a1710;
+      --text-white: #ffffff;
+      --text-muted: #b8c7be;
+      --border-gold: rgba(212, 175, 55, 0.3);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at top, rgba(212, 175, 55, 0.12), transparent 25%),
+        radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.1), transparent 30%),
+        var(--bg-dark);
+      color: var(--text-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(6, 14, 10, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-gold);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 6%;
+    }
+
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo-img {
+      height: 52px;
+      width: 52px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      object-fit: cover;
+      background: #000;
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+    }
+
+    .brand-name {
+      font-family: 'Cinzel', serif;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      letter-spacing: 1.5px;
+    }
+
+    .brand-tag {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 3px;
+      color: #fff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+    }
+
+    .btn-nav-call {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #050a07;
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    }
+
+    .btn-nav-call:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 22px rgba(212, 175, 55, 0.5);
+    }
+
+    /* Hero Section with Logo */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 5rem 6% 4.5rem;
+      text-align: center;
+      background:
+        linear-gradient(135deg, rgba(6, 14, 10, 0.70), rgba(6, 14, 10, 0.72)),
+        url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      border-bottom: 1px solid var(--border-gold);
+      box-shadow: inset 0 0 30px rgba(212, 175, 55, 0.12);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.18), transparent 25%),
+        radial-gradient(circle at 80% 15%, rgba(14, 165, 233, 0.08), transparent 25%),
+        linear-gradient(180deg, rgba(6, 14, 10, 0.12), rgba(6, 14, 10, 0.42));
+      pointer-events: none;
+    }
+
+    .hero > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-center-logo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      box-shadow: 0 0 35px rgba(212, 175, 55, 0.5);
+      border: 3px solid var(--gold);
+      margin-bottom: 1.4rem;
+      background: #000;
+      object-fit: cover;
+      animation: pulse 4s infinite ease-in-out;
+    }
+
+    .hero-visual {
+      display: block;
+      width: min(330px, 72vw);
+      height: 195px;
+      margin: 0 auto 1.5rem;
+      border-radius: 22px;
+      object-fit: cover;
+      border: 2px solid rgba(212, 175, 55, 0.7);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45), 0 0 20px rgba(212, 175, 55, 0.2);
+      background: #111;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    .offer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(212, 175, 55, 0.18);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 8px 24px;
+      border-radius: 50px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #ffffff 15%, var(--gold-light) 65%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+      letter-spacing: 1.5px;
+    }
+
+    .hero-subtext {
+      color: var(--text-muted);
+      font-size: 1.15rem;
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.7;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .btn-hero {
+      padding: 16px 36px;
+      border-radius: 50px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.3s ease;
+      min-width: 220px;
+    }
+
+    .btn-hero-call {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #050a07;
+      box-shadow: 0 6px 25px rgba(212, 175, 55, 0.4);
+    }
+
+    .btn-hero-wa {
+      background: #25D366;
+      color: #ffffff;
+      box-shadow: 0 6px 25px rgba(37, 211, 102, 0.35);
+    }
+
+    .btn-hero-direction {
+      background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+      color: #ffffff;
+      box-shadow: 0 6px 25px rgba(14, 165, 233, 0.35);
+    }
+
+    .btn-hero:hover {
+      transform: translateY(-3px);
+    }
+
+    /* Highlights Strip */
+    .highlights-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 2.5rem 6%;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .highlight-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(212, 175, 55, 0.15);
+    }
+
+    .highlight-icon {
+      font-size: 1.9rem;
+      color: var(--gold);
+    }
+
+    .highlight-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-white);
+    }
+
+    .highlight-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Section Layout */
+    .section-wrap {
+      padding: 5rem 6%;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .section-tag {
+      text-align: center;
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header {
+      font-family: 'Cinzel', serif;
+      font-size: 2.4rem;
+      text-align: center;
+      color: var(--gold-light);
+      margin-bottom: 0.8rem;
+    }
+
+    .section-desc {
+      text-align: center;
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 3.5rem;
+      font-size: 1rem;
+    }
+
+    /* Services Grid with Visual Image Headers */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 28px;
+    }
+
+    .service-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 18px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-box:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7), 0 0 18px rgba(212, 175, 55, 0.25);
+    }
+
+    .service-img-wrap {
+      height: 180px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .service-box:hover .service-img-wrap img {
+      transform: scale(1.06);
+    }
+
+    .service-price-badge {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(6, 14, 10, 0.88);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .service-content {
+      padding: 1.8rem;
+    }
+
+    .service-content h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.3rem;
+      color: #ffffff;
+      margin-bottom: 0.6rem;
+    }
+
+    .service-content p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-book-service {
+      padding: 9px 20px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      border: 1px solid var(--border-gold);
+      text-decoration: none;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .btn-book-service:hover {
+      background: var(--gold);
+      color: #050a07;
+      border-color: var(--gold);
+    }
+
+    /* Ambience Gallery */
+    .ambience-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+    }
+
+    .ambience-card {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      height: 260px;
+    }
+
+    .ambience-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .ambience-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .ambience-tag {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      background: rgba(6, 14, 10, 0.85);
+      border: 1px solid var(--gold);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    /* Location Section */
+    .location-box {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .location-info {
+      padding: 3rem;
+    }
+
+    .info-row {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 1.8rem;
+    }
+
+    .info-row i {
+      font-size: 1.4rem;
+      color: var(--gold);
+      margin-top: 4px;
+    }
+
+    .info-row h4 {
+      font-size: 1.05rem;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .info-row p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .map-frame-box iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      border: none;
+    }
+
+    /* Mobile Sticky Bar */
+    .mobile-bar {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bar {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        box-shadow: 0 -4px 15px rgba(0,0,0,0.8);
+      }
+
+      .mobile-btn-call {
+        background: linear-gradient(135deg, var(--gold-light), var(--gold));
+        color: #050a07;
+        padding: 15px;
+        text-align: center;
+        font-weight: 800;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 0.95rem;
+      }
+
+      .mobile-btn-wa {
+        background: #25D366;
+        color: #ffffff;
+        padding: 15px;
+        text-align: center;
+        font-weight: 800;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 0.95rem;
+      }
+
+      .mobile-btn-direction {
+        background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+        color: #ffffff;
+        padding: 15px;
+        text-align: center;
+        font-weight: 800;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 0.95rem;
+      }
+
+      .location-box {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .location-info {
+        padding: 2rem 1.5rem;
+      }
+
+      footer {
+        padding-bottom: 5.5rem !important;
+      }
+    }
+
+    /* Footer */
+    footer {
+      background: #030705;
+      text-align: center;
+      padding: 3rem 6%;
+      border-top: 1px solid var(--border-gold);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+  </style>
+  <style>
+    :root {
+      --gold-light: #b47c72;
+      --gold: #a66d63;
+      --gold-dark: #754d48;
+      --bg-dark: #fbf7f4;
+      --bg-card: #ffffff;
+      --bg-surface: #f2e8e4;
+      --text-white: #382b2b;
+      --text-muted: #756766;
+      --border-gold: rgba(166, 109, 99, 0.2);
+      --ink: #382b2b;
+      --rose: #a66d63;
+      --paper: #fbf7f4;
+      --blush: #f2e8e4;
+    }
+
+    * { font-family: 'DM Sans', sans-serif; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+
+    nav {
+      position: sticky;
+      background: rgba(251, 247, 244, 0.96);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 0.8rem max(6%, calc((100% - 1220px) / 2));
+      backdrop-filter: blur(14px);
+    }
+    .brand-box { gap: 14px; }
+    .brand-logo-img {
+      width: 48px;
+      height: 48px;
+      border: 0;
+      box-shadow: none;
+      background: #211d1c;
+    }
+    .brand-name {
+      color: var(--ink);
+      font: 600 1.15rem 'Playfair Display', serif;
+      letter-spacing: 1px;
+    }
+    .brand-tag {
+      color: var(--rose);
+      font-size: 0.62rem;
+      letter-spacing: 2px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.87rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover { color: var(--rose); }
+    .btn-nav-call {
+      background: var(--rose);
+      color: #fff;
+      border-radius: 4px;
+      box-shadow: none;
+      padding: 11px 18px;
+    }
+    .btn-nav-call:hover { background: var(--gold-dark); box-shadow: none; }
+
+    .hero {
+      max-width: 1440px;
+      min-height: 590px;
+      margin: 0 auto;
+      padding: 76px max(6%, calc((100% - 1220px) / 2));
+      display: grid;
+      grid-template-columns: 1fr 0.92fr;
+      align-items: center;
+      gap: clamp(40px, 7vw, 100px);
+      text-align: left;
+      background: var(--paper);
+      border: 0;
+      box-shadow: none;
+    }
+    .hero::before { display: none; }
+    .hero-copy { max-width: 580px; }
+    .hero-image-wrap {
+      position: relative;
+      height: 440px;
+    }
+    .hero-image-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 18px -18px -18px 18px;
+      border: 1px solid #d5b9b1;
+      pointer-events: none;
+    }
+    .hero-visual {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      border: 0;
+      border-radius: 46% 46% 4px 4px;
+      box-shadow: none;
+      object-fit: cover;
+    }
+    .offer-pill {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0;
+      margin: 0 0 20px;
+      color: var(--rose);
+      font-size: 0.76rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      color: var(--ink);
+      background: none;
+      -webkit-text-fill-color: currentColor;
+      font: 500 clamp(3rem, 5vw, 4.7rem)/1.08 'Playfair Display', serif;
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+    .hero-subtext {
+      max-width: 460px;
+      color: var(--text-muted);
+      font-size: 1.04rem;
+      margin: 0 0 30px;
+    }
+    .hero-cta-group { justify-content: flex-start; gap: 12px; }
+    .btn-hero {
+      min-width: 0;
+      padding: 14px 21px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+    .btn-hero-call {
+      color: #fff;
+      background: var(--rose);
+      box-shadow: none;
+    }
+    .btn-hero-wa {
+      color: var(--ink);
+      background: transparent;
+      border: 1px solid #d8c6c1;
+      box-shadow: none;
+    }
+    .btn-hero-direction { display: none; }
+    .btn-hero:hover { transform: translateY(-2px); }
+
+    .highlights-strip {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 25px 0;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      background: transparent;
+      border-top: 1px solid var(--border-gold);
+      border-bottom: 1px solid var(--border-gold);
+    }
+    .highlight-card {
+      padding: 8px 20px;
+      border: 0;
+      border-right: 1px solid var(--border-gold);
+      border-radius: 0;
+      background: transparent;
+    }
+    .highlight-card:last-child { border-right: 0; }
+    .highlight-icon { color: var(--rose); font-size: 1.45rem; }
+    .highlight-title { color: var(--ink); font-size: 0.9rem; }
+    .highlight-desc { color: var(--text-muted); }
+
+    .section-wrap {
+      max-width: 1220px;
+      padding: 88px 0;
+    }
+    .section-tag {
+      color: var(--rose);
+      font-size: 0.72rem;
+      letter-spacing: 2.4px;
+    }
+    .section-header {
+      color: var(--ink);
+      font: 500 clamp(2.1rem, 4vw, 3rem)/1.2 'Playfair Display', serif;
+      margin-bottom: 12px;
+    }
+    .section-desc { color: var(--text-muted); margin-bottom: 42px; }
+    .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .service-box {
+      background: #fff;
+      border: 1px solid #eee2de;
+      border-radius: 5px;
+      box-shadow: 0 8px 25px rgba(67, 43, 40, 0.035);
+    }
+    .service-box:hover {
+      transform: translateY(-4px);
+      border-color: #d7b6ad;
+      box-shadow: 0 14px 34px rgba(67, 43, 40, 0.09);
+    }
+    .service-img-wrap { height: 205px; }
+    .service-price-badge {
+      background: rgba(251, 247, 244, 0.95);
+      border: 0;
+      border-radius: 2px;
+      color: var(--rose);
+    }
+    .service-content { padding: 24px; }
+    .service-content h3 {
+      color: var(--ink);
+      font: 600 1.28rem 'Playfair Display', serif;
+    }
+    .service-content p { color: var(--text-muted); }
+    .btn-book-service {
+      padding: 0;
+      color: var(--rose);
+      border: 0;
+      border-radius: 0;
+    }
+    .btn-book-service:hover { background: transparent; color: var(--gold-dark); }
+
+    .ambience-grid { grid-template-columns: 1.15fr 0.85fr 0.85fr; gap: 16px; }
+    .ambience-card {
+      height: 300px;
+      border: 0;
+      border-radius: 4px;
+    }
+    .ambience-card:first-child { height: 360px; grid-row: span 2; }
+    .ambience-tag {
+      background: rgba(251, 247, 244, 0.93);
+      border: 0;
+      border-radius: 2px;
+      color: var(--ink);
+    }
+
+    .location-box {
+      grid-template-columns: 0.9fr 1.1fr;
+      background: var(--blush);
+      border: 0;
+      border-radius: 5px;
+    }
+    .location-info { padding: clamp(28px, 5vw, 58px); }
+    .info-row { gap: 15px; }
+    .info-row i { color: var(--rose); }
+    .info-row h4 { color: var(--ink); font: 600 1.1rem 'Playfair Display', serif; }
+    .info-row p { color: var(--text-muted); overflow-wrap: anywhere; }
+    .map-frame-box iframe { min-height: 430px; }
+    .location-info .btn-hero-direction { display: inline-flex; }
+    .location-info .btn-hero-call { display: none; }
+
+    .mobile-bar { display: none; }
+    footer {
+      background: #382b2b;
+      border: 0;
+      color: #eadfdb;
+      padding: 34px 6%;
+    }
+    footer p + p { margin-top: 6px; font-size: 0.8rem; }
+
+    @media (max-width: 900px) {
+      .hero { gap: 34px; min-height: 500px; }
+      .hero-image-wrap { height: 370px; }
+      .nav-links { gap: 16px; }
+      .section-wrap { padding: 68px 5%; }
+      .highlights-strip { margin: 0 5%; grid-template-columns: repeat(2, 1fr); }
+      .highlight-card:nth-child(2) { border-right: 0; }
+      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      nav { padding: 10px 5%; }
+      .brand-logo-img { width: 42px; height: 42px; }
+      .brand-name { font-size: 1rem; }
+      .brand-tag { font-size: 0.55rem; letter-spacing: 1.4px; }
+      .nav-links { display: none; }
+      .btn-nav-call { padding: 10px 12px; font-size: 0; }
+      .btn-nav-call i { font-size: 1rem; }
+      .hero {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 32px;
+        padding: 38px 6% 52px;
+      }
+      .hero-image-wrap { height: 310px; margin-right: 14px; }
+      .hero h1 { font-size: 3.15rem; }
+      .hero-subtext { font-size: 0.96rem; }
+      .hero-cta-group { display: grid; grid-template-columns: 1fr 1fr; }
+      .btn-hero { padding: 13px 10px; font-size: 0.82rem; }
+      .highlights-strip { margin: 0 6%; padding: 18px 0; }
+      .highlight-card { padding: 10px; gap: 10px; }
+      .highlight-icon { font-size: 1.2rem; }
+      .highlight-title { font-size: 0.8rem; }
+      .highlight-desc { font-size: 0.7rem; }
+      .section-wrap { padding: 62px 6%; }
+      .section-desc { margin-bottom: 28px; }
+      .services-grid { grid-template-columns: 1fr; gap: 16px; }
+      .service-img-wrap { height: 220px; }
+      .ambience-grid { grid-template-columns: 1fr 1fr; }
+      .ambience-card, .ambience-card:first-child { height: 220px; grid-row: auto; }
+      .ambience-card:first-child { grid-column: span 2; }
+      .location-box { grid-template-columns: 1fr; }
+      .location-info { padding: 28px 22px; }
+      .map-frame-box iframe { min-height: 310px; }
+      .mobile-bar {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        position: fixed;
+        inset: auto 0 0;
+        z-index: 9999;
+        box-shadow: 0 -4px 18px rgba(56, 43, 43, 0.13);
+      }
+      .mobile-btn-call, .mobile-btn-wa, .mobile-btn-direction {
+        padding: 14px 5px;
+        color: #fff;
+        background: var(--rose);
+        font-size: 0.78rem;
+      }
+      .mobile-btn-wa { background: #697d69; }
+      .mobile-btn-direction { background: #574746; }
+      footer { padding-bottom: 5rem !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#" class="brand-box">
+      <img src="logo.png" onerror="this.src='Logo.png'" alt="SS Beauty Spa Logo" class="brand-logo-img">
+      <div>
+        <span class="brand-name">SS BEAUTY SPA</span>
+        <span class="brand-tag">RELAX • REJUVENATE • REFRESH</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Treatments</a>
+      <a href="#ambience">Our Space</a>
+      <a href="#visit">Find Us</a>
+      <a href="tel:+918919584117" class="btn-nav-call"><i class="fa-solid fa-phone"></i> +91 89195 84117</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-copy">
+      <div class="offer-pill">SS Beauty Spa · Gachibowli, Hyderabad</div>
+      <h1>Beauty &amp; wellness,<br>made personal.</h1>
+      <p class="hero-subtext">
+        Step away from the everyday and settle into a thoughtful beauty and wellness experience at SS Beauty Spa, Gachibowli.
+      </p>
+      <div class="hero-cta-group">
+        <a href="https://wa.me/918919584117?text=Hi%20SS%20Beauty%20Spa,%20I%20would%20like%20to%20book%20an%20appointment." class="btn-hero btn-hero-call" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Book an appointment
+        </a>
+        <a href="#services" class="btn-hero btn-hero-wa">Explore treatments</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Calm, welcoming spa treatment room" class="hero-visual">
+    </div>
+  </header>
+
+  <!-- Highlights Ribbon -->
+  <section class="highlights-strip">
+    <div class="highlight-card">
+      <i class="fa-solid fa-spa highlight-icon"></i>
+      <div>
+        <div class="highlight-title">Certified Therapists</div>
+        <div class="highlight-desc">Trained male & female staff</div>
+      </div>
+    </div>
+    <div class="highlight-card">
+      <i class="fa-solid fa-shield-halved highlight-icon"></i>
+      <div>
+        <div class="highlight-title">100% Hygienic</div>
+        <div class="highlight-desc">Sanitized private AC rooms</div>
+      </div>
+    </div>
+    <div class="highlight-card">
+      <i class="fa-solid fa-gem highlight-icon"></i>
+      <div>
+        <div class="highlight-title">Luxury Ambience</div>
+        <div class="highlight-desc">Soothing music & aromas</div>
+      </div>
+    </div>
+    <div class="highlight-card">
+      <i class="fa-solid fa-train-subway highlight-icon"></i>
+      <div>
+        <div class="highlight-title">Gachibowli Location</div>
+        <div class="highlight-desc">Easy parking & access</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="section-wrap" id="services">
+    <div class="section-tag">Signature Massages</div>
+    <h2 class="section-header">Therapeutic Treatments</h2>
+    <p class="section-desc">Personalized wellness treatments designed to melt away muscle fatigue, body pain, and everyday work stress.</p>
+
+    <div class="services-grid">
+      <!-- Full Body Massage -->
+      <div class="service-box">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Full Body Massage">
+          <span class="service-price-badge">60 / 90 Mins</span>
+        </div>
+        <div class="service-content">
+          <h3>Full Body Massage</h3>
+          <p>Head-to-toe relaxation using pure warm botanical oils to eliminate muscle tiredness and increase oxygen circulation.</p>
+          <a href="https://wa.me/918919584117?text=I%20am%20interested%20in%20Full%20Body%20Massage" class="btn-book-service" target="_blank">Book Appointment <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Deep Tissue Massage -->
+      <div class="service-box">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600&q=80" alt="Deep Tissue Massage">
+          <span class="service-price-badge">Firm Pressure</span>
+        </div>
+        <div class="service-content">
+          <h3>Deep Tissue Massage</h3>
+          <p>Specialized deep pressure strokes targeting chronic knots in the neck, lower back, and shoulders for severe pain relief.</p>
+          <a href="https://wa.me/918919584117?text=I%20am%20interested%20in%20Deep%20Tissue%20Massage" class="btn-book-service" target="_blank">Book Appointment <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Swedish Massage -->
+      <div class="service-box">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=600&q=80" alt="Swedish Massage">
+          <span class="service-price-badge">Classic Relax</span>
+        </div>
+        <div class="service-content">
+          <h3>Swedish Massage</h3>
+          <p>Gentle rhythmic gliding strokes that promote restful sleep, soothe sore muscles, and calm the central nervous system.</p>
+          <a href="https://wa.me/918919584117?text=I%20am%20interested%20in%20Swedish%20Massage" class="btn-book-service" target="_blank">Book Appointment <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Aromatherapy Massage -->
+      <div class="service-box">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80" alt="Aromatherapy Massage">
+          <span class="service-price-badge">Stress Relief</span>
+        </div>
+        <div class="service-content">
+          <h3>Aromatherapy Massage</h3>
+          <p>Calming organic essential oil blends to release mental tension, reduce anxiety, and deeply refresh your spirit.</p>
+          <a href="https://wa.me/918919584117?text=I%20am%20interested%20in%20Aromatherapy" class="btn-book-service" target="_blank">Book Appointment <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Foot Reflexology -->
+      <div class="service-box">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=600&q=80" alt="Foot Reflexology">
+          <span class="service-price-badge">Targeted Pressure</span>
+        </div>
+        <div class="service-content">
+          <h3>Foot Reflexology</h3>
+          <p>Acupressure foot and lower leg therapy designed to restore energy pathways and relieve standing fatigue.</p>
+          <a href="https://wa.me/918919584117?text=I%20am%20interested%20in%20Foot%20Reflexology" class="btn-book-service" target="_blank">Book Appointment <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Spa Packages -->
+      <div class="service-box">
+        <div class="service-img-wrap">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Spa Packages">
+          <span class="service-price-badge">Starts @ ₹999</span>
+        </div>
+        <div class="service-content">
+          <h3>Exclusive Spa Packages</h3>
+          <p>Tailored full-body ritual packages combining massage, body polishing, and steam at special introductory rates.</p>
+          <a href="https://wa.me/918919584117?text=Please%20share%20details%20about%20Spa%20Packages" class="btn-book-service" target="_blank">Inquire Packages <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ambience Gallery -->
+  <section class="section-wrap" style="padding-top: 0;">
+    <div class="section-tag" id="ambience">The SS Beauty Spa experience</div>
+    <h2 class="section-header">Luxury Ambience</h2>
+    <p class="section-desc">Designed with soothing lighting, aromatherapy essences, and tranquil private therapy rooms.</p>
+
+    <div class="ambience-grid">
+      <div class="ambience-card">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80" alt="Spa Relaxation Room">
+        <div class="ambience-tag"><i class="fa-solid fa-check"></i> Private Therapy Suites</div>
+      </div>
+      <div class="ambience-card">
+        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80" alt="Spa Aromatherapy Setup">
+        <div class="ambience-tag"><i class="fa-solid fa-spa"></i> Premium Herbal Oils</div>
+      </div>
+      <div class="ambience-card">
+        <img src="counter.png" alt="100% Sanitized & Clean">
+        <div class="ambience-tag"><i class="fa-solid fa-gem"></i> 100% Sanitized & Clean</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Contact Section -->
+  <section class="section-wrap" id="visit" style="padding-top: 0;">
+    <div class="section-tag">Find Us</div>
+    <h2 class="section-header">Visit Our Centre</h2>
+    <p class="section-desc">Visit us in Chhota Anjaiah Nagar, Gachibowli, Hyderabad.</p>
+
+    <div class="location-box">
+      <div class="location-info">
+        <div class="info-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <h4>Address</h4>
+            <p>Flat no 302, Sri Krishna Paradise, Street No. 3, Chhota Anjaiah Nagar, Gachibowli, Hyderabad, Telangana 500032</p>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <i class="fa-solid fa-clock"></i>
+          <div>
+            <h4>Operating Hours</h4>
+            <p>Open 7 Days a Week: <strong>10:30 AM – 09:00 PM</strong></p>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <h4>Direct Booking Line</h4>
+            <p>+91 89195 84117</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 2rem;">
+          <a href="https://www.google.com/maps/place/SS+Beauty+Spa/@17.4454312,78.3626624,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb99fff167d665:0xb33b37b7c0f0df44!8m2!3d17.4454312!4d78.3626624!16s%2Fg%2F11wqr5kglj?entry=ttu&amp;g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" class="btn-hero btn-hero-direction" style="font-size: 0.95rem; padding: 14px 28px;" target="_blank" rel="noopener">
+            <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps
+          </a>
+        </div>
+      </div>
+
+      <div class="map-frame-box">
+        <iframe src="https://maps.google.com/maps?q=17.4454312,78.3626624&amp;z=17&amp;output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Mobile Action Buttons -->
+  <div class="mobile-bar">
+    <a href="tel:+918919584117" class="mobile-btn-call"><i class="fa-solid fa-phone"></i> Call</a>
+    <a href="https://wa.me/918919584117?text=Hi,%20I%20want%20to%20know%20more%20about%20SS%20Beauty%20Spa%20services" class="mobile-btn-wa" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=17.4454312,78.3626624" class="mobile-btn-direction" target="_blank"><i class="fa-solid fa-location-dot"></i> Directions</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 <strong>SS Beauty Spa</strong>. All Rights Reserved.</p>
+    <p>Flat no 302, Sri Krishna Paradise, Street No. 3, Chhota Anjaiah Nagar, Gachibowli, Hyderabad, Telangana 500032.</p>
+  </footer>
+
+</body>
+</html>
